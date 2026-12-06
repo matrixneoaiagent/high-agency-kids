@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Make It Happen — The High Agency Playbook for Kids</title>
+<style>
+@font-face{font-family:"Baloo 2";src:url("fonts/static/Baloo2-800.ttf");font-weight:800;font-display:block}
+@font-face{font-family:"Nunito";src:url("fonts/static/Nunito-600.ttf");font-weight:600;font-display:block}
+@font-face{font-family:"Nunito";src:url("fonts/static/Nunito-700.ttf");font-weight:700;font-display:block}
+@font-face{font-family:"Nunito";src:url("fonts/static/Nunito-800.ttf");font-weight:800;font-display:block}
+@font-face{font-family:"Nunito";src:url("fonts/static/Nunito-900.ttf");font-weight:900;font-display:block}
+@font-face{font-family:"Nunito";src:url("fonts/static/Nunito-1000.ttf");font-weight:1000;font-display:block}
+@font-face{font-family:"Caveat";src:url("fonts/static/Caveat-400.ttf");font-weight:400;font-display:block}
+@font-face{font-family:"Caveat";src:url("fonts/static/Caveat-700.ttf");font-weight:700;font-display:block}
+
+:root{
+  --ink:#15233c;
+  --paper:#fbf3e2;
+  --cream:#fff8e9;
+  --coral:#ef5b45;
+  --mustard:#f6b93b;
+  --teal:#1f9e8e;
+  --blue:#2f5bd3;
+  --violet:#8a63d2;
+  --pink:#f07fa4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper)}
+body{-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+
+.poster{
+  position:relative;width:1728px;height:2304px;overflow:hidden;
+  background:var(--paper);color:var(--ink);
+  padding:88px 108px 72px;
+  font-family:"Nunito",sans-serif;
+}
+/* faint paper dots */
+.poster::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(#15233c14 1.6px, transparent 1.6px);
+  background-size:26px 26px;
+}
+
+.topbar{position:relative;display:flex;justify-content:space-between;align-items:center;
+  font-weight:900;font-size:19px;letter-spacing:.19em;text-transform:uppercase;color:#15233caa}
+.topbar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--coral);margin-right:12px;vertical-align:1px}
+
+.header{position:relative;display:flex;align-items:flex-start;justify-content:space-between;margin-top:26px}
+.headline{width:1050px}
+.kicker{font-weight:900;font-size:27px;letter-spacing:.22em;text-transform:uppercase;color:var(--coral)}
+h1{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:214px;line-height:.795;letter-spacing:-.015em;margin-top:18px}
+h1 .line2{color:var(--coral)}
+h1 .spark{display:inline-block;width:64px;height:64px;vertical-align:56px;margin-left:14px}
+.tagline{margin-top:26px;font-weight:700;font-size:31px;line-height:1.26;color:#15233ccc;max-width:760px}
+.tagline b{color:var(--ink)}
+
+.hero{width:566px;height:520px;margin-top:-6px;position:relative}
+.hero svg{width:100%;height:100%;overflow:visible}
+.hero .caption{margin-top:-20px;text-align:center;font-weight:800;font-size:20px;letter-spacing:.01em;color:#15233cb0}
+
+.defbar{position:relative;margin-top:26px;background:var(--ink);color:var(--cream);
+  border-radius:22px;padding:26px 40px;display:flex;align-items:center;gap:26px}
+.defbar .badge{flex:0 0 auto;background:var(--mustard);color:var(--ink);font-weight:1000;font-size:19px;
+  letter-spacing:.16em;text-transform:uppercase;padding:9px 16px;border-radius:999px}
+.defbar p{font-size:33px;font-weight:800;line-height:1.2;letter-spacing:-.005em}
+.defbar em{font-style:normal;color:var(--mustard)}
+
+.moves{margin-top:42px;position:relative}
+.moves-head{display:flex;align-items:flex-end;justify-content:space-between}
+.moves-head h2{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:58px;letter-spacing:-.01em}
+.moves-head .note{font-family:"Caveat",cursive;font-size:38px;color:#15233cb0;transform:rotate(-1.5deg);padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:20px}
+.card{position:relative;border:5px solid var(--ink);border-radius:26px;padding:24px 22px 22px;
+  min-height:540px;padding-bottom:58pxbox-shadow:9px 9px 0 var(--ink);background:var(--cream);overflow:hidden}
+.card .num{position:absolute;top:18px;right:20px;font-family:"Baloo 2";font-weight:800;font-size:44px;line-height:1;color:#15233c33}
+.card .icon{width:132px;height:132px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  border:5px solid var(--ink);margin-bottom:20px}
+.card .icon svg{width:82px;height:82px}
+.card h3{font-family:"Baloo 2";font-weight:800;font-size:38px;line-height:.98;letter-spacing:-.01em;text-transform:uppercase;min-height:76px}
+.card p{margin-top:14px;font-size:23.5px;font-weight:650;line-height:1.24;color:#15233cd9}
+.card .tip{position:absolute;left:22px;right:22px;bottom:22px;font-family:"Caveat";font-size:26px;line-height:1;color:#15233cb3}
+.card .tape{position:absolute;left:-10px;bottom:-10px;width:120px;height:120px;border-radius:50%;opacity:.16}
+.c1{background:#fdf0cf}.c1 .icon{background:var(--mustard)}.c1 .tape{background:var(--mustard)}
+.c2{background:#dcf2ec}.c2 .icon{background:var(--teal)}.c2 .tape{background:var(--teal)}
+.c3{background:#fde3dd}.c3 .icon{background:var(--coral)}.c3 .tape{background:var(--coral)}
+.c4{background:#e0e7fb}.c4 .icon{background:var(--blue)}.c4 .tape{background:var(--blue)}
+.c5{background:#ece3f9}.c5 .icon{background:var(--violet)}.c5 .tape{background:var(--violet)}
+.card .icon svg .st{stroke:var(--ink)}
+.card .icon svg .fill-ink{fill:var(--ink)}
+.card .icon svg .fill-cream{fill:var(--cream)}
+
+.trap{position:relative;margin-top:34px;background:var(--coral);border:5px solid var(--ink);border-radius:30px;
+  padding:24px 38px 22px;box-shadow:9px 9px 0 var(--ink);color:var(--cream)}
+.trap-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.trap-head h2{font-family:"Baloo 2";font-weight:800;font-size:58px;letter-spacing:-.01em;color:#fff8e9}
+.trap-head p{font-family:"Caveat";font-size:38px;color:#fff8e9dd}
+.trap-rows{margin-top:8px}
+.trap-row{display:grid;grid-template-columns:540px 1fr;align-items:center;gap:26px;padding:8px 0;border-top:3px dashed #fff8e966}
+.trap-row:first-child{border-top:0}
+.trap-row .bad{display:flex;align-items:center;gap:14px;font-weight:1000;font-size:24px;letter-spacing:.05em;text-transform:uppercase}
+.trap-row .bad .x{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--coral);
+  display:flex;align-items:center;justify-content:center}
+.trap-row .bad .x svg{width:18px;height:18px}
+.trap-row .fix{display:flex;align-items:center;gap:14px;font-family:"Caveat";font-size:39px;line-height:1.02;color:#fff8e9}
+.trap-row .fix .arrow{flex:0 0 auto;display:flex;align-items:center}
+.trap-row .fix .arrow svg{width:26px;height:19px}
+
+.footer{position:absolute;left:108px;right:108px;bottom:72px}
+.quote{background:var(--ink);color:var(--cream);border-radius:30px;padding:30px 42px 26px;
+  display:flex;align-items:center;gap:34px}
+.quote .mark{font-family:"Baloo 2";font-size:130px;line-height:.6;color:var(--mustard);height:70px}
+.quote .q{flex:1}
+.quote .q .text{font-family:"Caveat";font-size:64px;line-height:.98;color:#fff8e9}
+.quote .q .by{margin-top:8px;font-weight:800;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:#fff8e9a8}
+.quote .badge{flex:0 0 auto;text-align:center;border-left:3px solid #fff8e933;padding-left:30px}
+.quote .badge .big{font-family:"Baloo 2";font-weight:800;font-size:38px;line-height:.9;color:var(--mustard)}
+.quote .badge .small{font-weight:900;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#fff8e9a8;margin-top:8px}
+.credits{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:16px;
+  font-weight:700;font-size:19px;color:#15233cb0}
+.credits b{font-weight:1000;color:var(--ink)}
+.credits .right{text-align:right}
+@page{size:18in 24in;margin:0}
+@media print{
+  html,body{width:18in;height:24in;background:#fbf3e2}
+  .poster{box-shadow:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <div class="topbar">
+    <div><span class="dot"></span>High Agency · A poster for kids</div>
+    <div>Print at 18 × 24 in</div>
+  </div>
+
+  <div class="header">
+    <div class="headline">
+      <div class="kicker">The High Agency Playbook</div>
+      <h1>MAKE IT<br><span class="line2">HAPPEN</span><svg class="spark" viewBox="0 0 100 100"><path d="M50 4 L60 38 L94 50 L60 62 L50 96 L40 62 L6 50 L40 38 Z" fill="#f6b93b" stroke="#15233c" stroke-width="5" stroke-linejoin="round"/></svg></h1>
+      <p class="tagline">A field guide for kids who would rather <b>build the thing</b> than wait for permission.</p>
+    </div>
+
+    <div class="hero">
+      <svg viewBox="0 0 560 520" aria-label="A kid riding a tricycle">
+        <!-- ground -->
+        <path d="M18 492 H542" stroke="#15233c" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18" opacity=".45"/>
+        <!-- far rear wheel -->
+        <circle cx="236" cy="392" r="92" fill="#fbf3e2" stroke="#15233c" stroke-width="22"/>
+        <circle cx="236" cy="392" r="58" fill="none" stroke="#15233c" stroke-width="4" opacity=".35"/>
+        <circle cx="236" cy="392" r="13" fill="#ef5b45" stroke="#15233c" stroke-width="4"/>
+        <!-- frame -->
+        <path d="M150 404 L262 404 L442 424" fill="none" stroke="#15233c" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M150 404 L262 404 L442 424" fill="none" stroke="#1f9e8e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M212 404 L226 292" fill="none" stroke="#15233c" stroke-width="24" stroke-linecap="round"/>
+        <path d="M212 404 L226 292" fill="none" stroke="#f6b93b" stroke-width="12" stroke-linecap="round"/>
+        <path d="M442 424 L444 300" fill="none" stroke="#15233c" stroke-width="24" stroke-linecap="round"/>
+        <path d="M442 424 L444 300" fill="none" stroke="#ef5b45" stroke-width="12" stroke-linecap="round"/>
+        <!-- seat -->
+        <rect x="190" y="278" width="82" height="20" rx="10" fill="#15233c"/>
+        <!-- handlebar -->
+        <path d="M404 288 Q444 268 474 286" fill="none" stroke="#15233c" stroke-width="17" stroke-linecap="round"/>
+        <circle cx="478" cy="287" r="12" fill="#f6b93b" stroke="#15233c" stroke-width="4"/>
+        <path d="M414 282 l0 -16" stroke="#15233c" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="414" cy="258" r="13" fill="#f6b93b" stroke="#15233c" stroke-width="4"/>
+        <!-- cape -->
+        <path d="M262 224 C214 212 150 230 122 268 C158 262 176 280 196 300 C214 280 240 268 270 268 Z"
+              fill="#2f5bd3" stroke="#15233c" stroke-width="6" stroke-linejoin="round"/>
+        <!-- legs -->
+        <path d="M248 322 L292 372 L326 394" fill="none" stroke="#15233c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M248 322 L292 372 L326 394" fill="none" stroke="#e8b48d" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M294 398 h40" stroke="#15233c" stroke-width="12" stroke-linecap="round"/>
+        <!-- torso -->
+        <path d="M245 322 C238 286 246 254 274 238 L314 250 C328 280 326 306 314 330 Z"
+              fill="#1f9e8e" stroke="#15233c" stroke-width="6" stroke-linejoin="round"/>
+        <!-- arm -->
+        <path d="M304 252 L356 262 L412 280" fill="none" stroke="#15233c" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M304 252 L356 262 L412 280" fill="none" stroke="#e8b48d" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- head -->
+        <circle cx="306" cy="190" r="46" fill="#e8b48d" stroke="#15233c" stroke-width="6"/>
+        <!-- helmet -->
+        <path d="M258 190 A48 48 0 0 1 352 184 L352 196 L258 196 Z" fill="#ef5b45" stroke="#15233c" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M352 194 l20 14" stroke="#15233c" stroke-width="6" stroke-linecap="round"/>
+        <path d="M258 190 q48 -22 94 0" fill="none" stroke="#15233c" stroke-width="4" opacity=".45"/>
+        <!-- face -->
+        <circle cx="292" cy="198" r="5.5" fill="#15233c"/>
+        <circle cx="322" cy="198" r="5.5" fill="#15233c"/>
+        <path d="M290 214 q16 14 32 0" fill="none" stroke="#15233c" stroke-width="5" stroke-linecap="round"/>
+        <!-- near rear wheel -->
+        <circle cx="150" cy="404" r="96" fill="#fbf3e2" stroke="#15233c" stroke-width="24"/>
+        <circle cx="150" cy="404" r="60" fill="none" stroke="#15233c" stroke-width="4" opacity=".35"/>
+        <circle cx="150" cy="404" r="14" fill="#ef5b45" stroke="#15233c" stroke-width="4"/>
+        <!-- front wheel -->
+        <circle cx="442" cy="424" r="70" fill="#fbf3e2" stroke="#15233c" stroke-width="22"/>
+        <circle cx="442" cy="424" r="42" fill="none" stroke="#15233c" stroke-width="4" opacity=".35"/>
+        <circle cx="442" cy="424" r="12" fill="#f6b93b" stroke="#15233c" stroke-width="4"/>
+        <!-- motion + sparkles -->
+        <path d="M60 360 h44 M48 400 h34 M66 440 h30" stroke="#15233c" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+        <path d="M96 176 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10 Z" fill="#f6b93b" stroke="#15233c" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M470 150 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7 Z" fill="#f07fa4" stroke="#15233c" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="380" cy="120" r="9" fill="#1f9e8e" stroke="#15233c" stroke-width="4"/>
+      </svg>
+      <div class="caption">Three wheels or you wobble — think, act, speak up</div>
+    </div>
+  </div>
+
+  <div class="defbar">
+    <span class="badge">High agency</span>
+    <p>You <em>happen to life</em> — instead of letting life happen to you.</p>
+  </div>
+
+  <div class="moves">
+    <div class="moves-head">
+      <h2>5 Power Moves</h2>
+      <div class="note">practise them until they’re automatic</div>
+    </div>
+    <div class="cards">
+
+      <div class="card c1">
+        <div class="num">01</div>
+        <div class="icon">
+          <svg viewBox="0 0 100 100">
+            <circle cx="41" cy="41" r="24" fill="#fff8e9" stroke="#15233c" stroke-width="7"/>
+            <path d="M59 59 L82 82" stroke="#15233c" stroke-width="10" stroke-linecap="round"/>
+            <path d="M41 29 v24 M29 41 h24" stroke="#15233c" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+          </svg>
+        </div>
+        <h3>Think it clear</h3>
+        <p>Ask: what’s really going on? Write it down. Say it in plain words.</p>
+        <div class="tip">Say it simple.</div>
+        <div class="tape"></div>
+      </div>
+
+      <div class="card c2">
+        <div class="num">02</div>
+        <div class="icon">
+          <svg viewBox="0 0 100 100">
+            <path d="M56 6 L24 54 h24 L42 94 L78 40 H52 Z" fill="#15233c" stroke="#15233c" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M56 6 L24 54 h24" fill="none" stroke="#fff8e9" stroke-width="4" opacity=".35"/>
+          </svg>
+        </div>
+        <h3>Take the first step</h3>
+        <p>Don’t wait to feel ready. Find tiny Level 1 — and do that.</p>
+        <div class="tip">Two minutes counts.</div>
+        <div class="tape"></div>
+      </div>
+
+      <div class="card c3">
+        <div class="num">03</div>
+        <div class="icon">
+          <svg viewBox="0 0 100 100">
+            <path d="M14 18 h64 a8 8 0 0 1 8 8 v34 a8 8 0 0 1 -8 8 H50 L32 86 V68 H14 a8 8 0 0 1 -8 -8 V26 a8 8 0 0 1 8 -8 Z"
+                  fill="#fff8e9" stroke="#15233c" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M32 34 h36 M32 48 h26" stroke="#15233c" stroke-width="7" stroke-linecap="round"/>
+            <path d="M78 8 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#f6b93b" stroke="#15233c" stroke-width="3.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Say what you think</h3>
+        <p>Be kind. Be honest. It’s OK to disagree with the crowd.</p>
+        <div class="tip">Kind + honest + brave.</div>
+        <div class="tape"></div>
+      </div>
+
+      <div class="card c4">
+        <div class="num">04</div>
+        <div class="icon">
+          <svg viewBox="0 0 100 100">
+            <path d="M50 6 C66 22 70 40 66 56 L34 56 C30 40 34 22 50 6 Z" fill="#fff8e9" stroke="#15233c" stroke-width="7" stroke-linejoin="round"/>
+            <circle cx="50" cy="38" r="10" fill="#2f5bd3" stroke="#15233c" stroke-width="5"/>
+            <path d="M34 56 L24 74 L40 70 L34 88 L50 76 L66 88 L60 70 L76 74 L66 56 Z"
+                  fill="#f6b93b" stroke="#15233c" stroke-width="6" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Ask “what if?”</h3>
+        <p>If it doesn’t break the laws of physics, it’s not impossible.</p>
+        <div class="tip">Ask: what would 10× try?</div>
+        <div class="tape"></div>
+      </div>
+
+      <div class="card c5">
+        <div class="num">05</div>
+        <div class="icon">
+          <svg viewBox="0 0 100 100">
+            <path d="M28 24 A36 36 0 1 1 20 60" fill="none" stroke="#15233c" stroke-width="9" stroke-linecap="round"/>
+            <path d="M12 12 L28 26 L12 40" fill="none" stroke="#15233c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M50 40 v18" stroke="#15233c" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="50" cy="70" r="5" fill="#15233c"/>
+          </svg>
+        </div>
+        <h3>Try. Flop. Fix.</h3>
+        <p>Treat problems like experiments: test, learn, adjust, go again.</p>
+        <div class="tip">Every flop is data.</div>
+        <div class="tape"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="trap">
+    <div class="trap-head">
+      <h2>Don’t get stuck!</h2>
+      <p>five traps that stop big ideas — and the escape hatch</p>
+    </div>
+    <div class="trap-rows">
+      <div class="trap-row"><div class="bad"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5 L14.5 14.5 M14.5 5.5 L5.5 14.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></span>“It’s too big.”</div><div class="fix"><span class="arrow"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10 H23 M16 3 L24 10 L16 17" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>What’s the smallest first step?</div></div>
+      <div class="trap-row"><div class="bad"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5 L14.5 14.5 M14.5 5.5 L5.5 14.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></span>“I need permission.”</div><div class="fix"><span class="arrow"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10 H23 M16 3 L24 10 L16 17" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Who says? What could I try right now?</div></div>
+      <div class="trap-row"><div class="bad"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5 L14.5 14.5 M14.5 5.5 L5.5 14.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></span>“Everyone is doing it.”</div><div class="fix"><span class="arrow"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10 H23 M16 3 L24 10 L16 17" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Normal gets forgotten. Weird gets remembered.</div></div>
+      <div class="trap-row"><div class="bad"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5 L14.5 14.5 M14.5 5.5 L5.5 14.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></span>“What if it goes wrong?”</div><div class="fix"><span class="arrow"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10 H23 M16 3 L24 10 L16 17" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Run the experiment. Then you’ll know.</div></div>
+      <div class="trap-row"><div class="bad"><span class="x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5 L14.5 14.5 M14.5 5.5 L5.5 14.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></span>“I’ll do it later.”</div><div class="fix"><span class="arrow"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10 H23 M16 3 L24 10 L16 17" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>There’s only now.</div></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="quote">
+      <div class="mark">“</div>
+      <div class="q">
+        <div class="text">There are no adults. There’s no normal.<br>There’s only now.</div>
+        <div class="by">George Mack · High Agency in 30 Minutes</div>
+      </div>
+      <div class="badge">
+        <div class="big">high<br>agency</div>
+        <div class="small">highagency.com</div>
+      </div>
+    </div>
+    <div class="credits">
+      <div>Inspired by <b>George Mack’s “High Agency in 30 Minutes”</b> · free to print &amp; share</div>
+      <div class="right">Made for the High Agency poster bounty · <b>poidh.xyz/base/bounty/1583</b></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
